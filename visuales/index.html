@@ -89,7 +89,7 @@ canvas{display:block;max-width:100%;max-height:78vh;box-shadow:0 14px 40px #000a
       <div class="f"><label for="tDate">Lanzamiento</label><input id="tDate" value="27 ene 2025"></div>
     </div>
     <div class="sec"><h2>Presets</h2>
-      <div class="row"><button class="btn" id="save">Guardar</button><button class="btn" id="rand">Aleatorio</button><button class="btn" id="exp">Exportar JSON</button></div>
+      <div class="row"><button class="btn" id="save">Guardar</button><button class="btn" id="rand" title="Tecla A">Aleatorio (A)</button><button class="btn" id="exp">Exportar JSON</button></div>
       <div class="row" id="presets" style="margin-top:.5rem"></div>
     </div>
   </aside>
@@ -213,7 +213,7 @@ async function startLive(kind){const btn=document.getElementById(kind),msg=docum
 document.getElementById('mic').onclick=()=>startLive('mic');
 document.getElementById('sys').onclick=()=>startLive('sys');
 document.getElementById('full').onclick=()=>{const el=document.querySelector('.frame');(el.requestFullscreen||el.webkitRequestFullscreen||function(){}).call(el)?.catch?.(()=>{});};
-document.addEventListener('keydown',e=>{if(e.key==='f'&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))document.getElementById('full').click();});
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase();if(k==='f')document.getElementById('full').click();if(k==='a')document.getElementById('rand').click();});
 function loadAudio(f){audioEl=audioEl||new Audio();audioEl.src=URL.createObjectURL(f);audioEl.loop=true;
  if(!ac||!window.__dest){ensureAC();
   const src=ac.createMediaElementSource(audioEl);src.connect(an);an.connect(ac.destination);window.__dest=ac.createMediaStreamDestination();src.connect(window.__dest);}
