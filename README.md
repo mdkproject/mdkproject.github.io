@@ -32,9 +32,13 @@ python -m http.server 8123
 
 Abre http://127.0.0.1:8123/ (`?lang=en` para ver el ingles).
 
-## KTRL Room (el estudio)
+## KTRL FX (publico)
 
-Herramientas de trabajo en `studio/`, publicadas en https://mdkproject.github.io/studio/ (no aparecen en buscadores ni hay enlace desde la web). Se instala en el celular con "Agregar a pantalla de inicio" y funciona sin conexion una vez abierto.
+Visualizer libre en `fx/`, publicado en https://mdkproject.github.io/fx/ y enlazado desde la cabecera. Codigo abierto con licencia MIT (`fx/LICENSE`). `visuales/` redirige a `fx/`.
+
+## KTRL Room (el estudio, privado)
+
+Herramientas de trabajo en `studio/`, publicadas en https://mdkproject.github.io/studio/ (no aparece en buscadores ni hay enlace desde la web; quien tenga el link puede abrirlo). Se instala en el celular con "Agregar a pantalla de inicio" y funciona sin conexion una vez abierto.
 
 | Modulo | Para que sirve |
 |---|---|
