@@ -201,7 +201,12 @@ section::after {
 .top nav a:hover::after, .top nav a[aria-current="true"]::after { transform: scaleX(1); }
 .top nav a.cta { color: var(--accent-ink); background: var(--accent); padding: .45rem .8rem; transition: background-color .25s; }
 .top nav a.cta:hover { background: var(--coral); }
-@media (max-width: 900px) { .top nav a:not(.cta) { display: none; } }
+.top nav a.tool { color: var(--fg); border: 1px solid var(--line); padding: .4rem .7rem; transition: border-color .25s, color .25s; }
+.top nav a.tool::after { display: none; }
+.top nav a.tool, .top nav a.cta, .mark { white-space: nowrap; }
+@media (max-width: 480px) { .top nav { gap: .5rem; } .top nav a.tool, .top nav a.cta { padding: .4rem .5rem; letter-spacing: .06em; } .mark { font-size: .8rem; } }
+.top nav a.tool:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 900px) { .top nav a:not(.cta):not(.tool) { display: none; } }
 
 /* Selector de idioma */
 .lang { display: inline-flex; border: 1px solid var(--line); }
@@ -772,6 +777,7 @@ footer .sig:hover .glyph { transform: rotate(180deg); }
       <a href="#colaboraciones">Colaboraciones</a>
       <a href="#en-vivo">En vivo</a>
       <a href="#eventos">Eventos</a>
+      <a class="tool" href="studio/" title="Herramientas de estudio de MD KTRL">KTRL Room</a>
       <a class="cta" href="#contacto">Contacto</a>
       <div class="lang" role="group" aria-label="Idioma">
         <button type="button" data-lang="es" aria-pressed="true" lang="es">ES</button>
@@ -1283,7 +1289,7 @@ footer .sig:hover .glyph { transform: rotate(180deg); }
       <a href="https://www.mixcloud.com/DMON_TRACKS/" target="_blank" rel="noopener" aria-label="Mixcloud"><svg class="ico" aria-hidden="true" style="--r:1.25"><use href="#i-mixcloud"/></svg></a>
       <a href="https://soundcloud.com/boness6" target="_blank" rel="noopener" aria-label="SoundCloud"><svg class="ico" aria-hidden="true" style="--r:1.25"><use href="#i-soundcloud"/></svg></a>
     </nav>
-    <span class="label">Lattice Rekords · Tacna, Perú</span>
+    <span class="label">Lattice Rekords · Tacna, Perú · <a href="studio/">KTRL Room</a> · <a href="visuales/">Visuales</a></span>
   </div>
 </footer>
 

@@ -1,7 +1,7 @@
 /* KTRL Room · modo sin conexión
    La página se pide primero a la red (para ver siempre lo último) y, si no hay señal, sale de la caché.
    Scripts, estilos y fuentes se sirven de la caché y se actualizan por detrás. */
-var VERSION = 'ktrl-room-v1';
+var VERSION = 'ktrl-room-v2';
 var SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/room.css',
   'js/logo.js', 'js/core.js', 'js/music.js', 'js/charts.js', 'js/pdf.js', 'js/dsp.js', 'js/poster.js', 'js/seed.js',
