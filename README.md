@@ -22,7 +22,7 @@ Todo esta en `index.html`.
 - **Destacado**: la seccion `#destacado` (cambia el enlace `data-sc` y los textos).
 - **Un lanzamiento nuevo**: copia una fila de `#log`; el boton de play usa `data-sc` con la URL del track o del set de SoundCloud.
 - **Textos en ingles**: agrega la frase en espanol y su traduccion al diccionario `EN`. En la consola, `MDK.missing()` lista lo que falta (nombres propios y numeros pueden quedar igual).
-- **Contacto**: el numero esta en el script (`wa.me/51944310246`), en `#v-tel` y en `mdktrl.vcf`.
+- **Contacto**: el numero esta en el script (`wa.me/51943025444`), en `#v-tel` y en `mdktrl.vcf`.
 
 ## Probar en local
 
