@@ -204,7 +204,7 @@
       v: 1,
       profile: {
         artist: 'MD KTRL', name: 'Marcelo López', alias: 'Bness', label: 'Lattice Rekords',
-        city: 'Tacna, Perú', dni: '', phone: '+51 944 310 246', email: 'mdkrvzy@gmail.com',
+        city: 'Tacna, Perú', dni: '', phone: '+51 943 025 444', email: 'mdkrvzy@gmail.com',
         web: 'https://mdkproject.github.io', instagram: 'm1ndktrl', beatsUrl: 'https://soundcloud.com/boness6',
         genres: 'Hip hop, trap y música electrónica'
       },
